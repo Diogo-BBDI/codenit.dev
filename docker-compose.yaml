@@ -30,8 +30,6 @@ services:
     extra_hosts:
       - "host.docker.internal:host-gateway"
     command: pnpm run dockerstart
-    profiles:
-      - production
 
   app-dev:
     image: codinit-dev:development
