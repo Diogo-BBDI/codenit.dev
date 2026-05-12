@@ -1,0 +1,13 @@
+diff --git a/dist/src/index.js b/dist/src/index.js
+index 5120304e763d65fd936292ea21cebd9f602f7f32..bb48c4960c40db31eb120dec3430fbe1ebd0d6a8 100644
+--- a/dist/src/index.js
++++ b/dist/src/index.js
+@@ -77610,7 +77610,7 @@ async function handlePrettyErrorRequest(log2, workerSrcOpts, request4) {
+   if (!acceptsPrettyError) {
+     return new Response2(error.stack, { status: 500 });
+   }
+-  const { Youch } = require("youch");
++  const { Youch } = await import("youch");
+   const youch = new Youch();
+   youch.defineSourceLoader(async (stackFrame) => {
+     if (!stackFrame.fileName) {
